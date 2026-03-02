@@ -1,0 +1,5 @@
+{
+  "name": "Auditio: Entrenamiento de Alturas",
+  "description": "Una aplicación de entrenamiento auditivo para músicos enfocada en la comparación de alturas de sonido (grave, agudo y unísono).",
+  "requestFramePermissions": []
+}
